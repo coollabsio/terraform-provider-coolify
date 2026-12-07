@@ -164,7 +164,7 @@ jobs:
 
       # Workflows, dependabot.yml and actions.lock, with .github/jactionlint.yaml.
       - name: Lint the workflows
-        uses: jdx/jactionlint@v2.6.0
+        uses: jdx/jactionlint@v2.7.0
 
       # The image is pinned by digest (the same as in the Coolify CLI repository). Update the tag
       # and the digest together.
